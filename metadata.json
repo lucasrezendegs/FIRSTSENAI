@@ -1,0 +1,6 @@
+{
+  "name": "SENAI FRC Robotics",
+  "description": "Landing page oficial das equipes de robótica FRC do SENAI: Robot's District (#9484) e Federal Force (#10466).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
