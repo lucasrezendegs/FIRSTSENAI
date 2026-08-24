@@ -6,11 +6,7 @@ export default function Footer() {
       <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
         <div className="flex flex-col md:flex-row justify-between items-center gap-8 mb-16">
           <div className="flex items-center gap-4">
-            {/* FOTO: Logo SENAI/Equipes Monocromático */}
-            <div className="w-10 h-10 bg-white flex items-center justify-center font-bold text-xl text-black">
-              S
-            </div>
-            <span className="font-black text-white text-2xl tracking-tighter uppercase">SENAI ROBOTICS</span>
+            <img src="/senai.svg" alt="SENAI" className="h-10 w-auto" />
           </div>
           
           <div className="flex items-center gap-2">

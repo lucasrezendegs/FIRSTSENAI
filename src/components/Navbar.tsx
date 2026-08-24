@@ -38,10 +38,7 @@ export default function Navbar() {
     >
       <div className="max-w-[1440px] mx-auto px-6 lg:px-12 flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <div className="w-8 h-8 bg-white text-black flex items-center justify-center font-bold text-lg">
-            S
-          </div>
-          <span className="font-black text-white text-xl tracking-tighter uppercase">SENAI ROBOTICS</span>
+          <img src="/senai.svg" alt="SENAI" className="h-8 w-auto" />
         </div>
 
         {/* Desktop Nav */}
