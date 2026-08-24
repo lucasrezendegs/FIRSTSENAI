@@ -68,9 +68,9 @@ export default function Hero() {
         <div className="grid grid-cols-2 md:grid-cols-4 border-t border-zinc-800">
           {[
             { label: 'Equipes de Elite', value: '02' },
-            { label: 'Alunos Impactados', value: '120+' },
+            { label: 'Alunos Impactados', value: '+90 mil' },
             { label: 'Meses de Projeto', value: '08' },
-            { label: 'Engenharia', value: '100%' }
+            { label: 'Países competindo', value: '+50%' }
           ].map((stat, idx) => (
             <div key={idx} className="flex flex-col py-6 md:py-10 border-r border-zinc-800 last:border-r-0 pr-6">
               <span className="text-4xl md:text-5xl font-black text-white tracking-tighter">{stat.value}</span>
