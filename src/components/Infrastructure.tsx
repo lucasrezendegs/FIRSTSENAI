@@ -70,9 +70,9 @@ export default function Infrastructure() {
                   <img 
                     src={item.image} 
                     alt={item.title} 
-                    className="w-full h-full object-cover opacity-10 grayscale mix-blend-luminosity group-hover:opacity-40 group-hover:grayscale-0 group-hover:scale-110 group-hover:mix-blend-normal transition-all duration-700 ease-out" 
+                    className="w-full h-full object-cover opacity-40 grayscale mix-blend-luminosity group-hover:opacity-80 group-hover:grayscale-0 group-hover:scale-110 group-hover:mix-blend-normal transition-all duration-700 ease-out" 
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent group-hover:from-black/80 transition-colors duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent group-hover:from-black/90 group-hover:via-black/30 transition-colors duration-700" />
                 </div>
 
                 <div className="relative z-10 flex justify-between items-start">
