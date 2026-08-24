@@ -56,7 +56,7 @@ export default function Teams() {
               <div className="absolute inset-0 bg-purple-900 mix-blend-multiply opacity-50 z-10" />
               {/* FOTO: Robô ou Equipe Robot's District */}
               <img 
-                src="https://images.unsplash.com/photo-1535378273068-9bb67d5beacd?q=80&w=2070&auto=format&fit=crop" 
+                src="/robots.webp" 
                 alt="Robot's District Robot"
                 className="absolute inset-0 w-full h-full object-cover grayscale mix-blend-luminosity group-hover:scale-105 transition-transform duration-1000"
               />
@@ -76,7 +76,7 @@ export default function Teams() {
               <div className="absolute inset-0 bg-blue-900 mix-blend-multiply opacity-50 z-10" />
               {/* FOTO: Robô ou Equipe Federal Force */}
               <img 
-                src="https://images.unsplash.com/photo-1517077304055-6e89abf092ba?q=80&w=2069&auto=format&fit=crop" 
+                src="/federal_force.webp" 
                 alt="Federal Force Robot"
                 className="absolute inset-0 w-full h-full object-cover grayscale mix-blend-luminosity group-hover:scale-105 transition-transform duration-1000"
               />

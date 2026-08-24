@@ -35,11 +35,11 @@ export default function AboutFRC() {
             </div>
           </div>
 
-          <div className="relative w-full aspect-[4/5] lg:aspect-[3/4] overflow-hidden grayscale hover:grayscale-0 transition-all duration-1000">
+          <div className="relative w-full aspect-[16/9] lg:aspect-[16/4] lg:col-span-2 overflow-hidden grayscale hover:grayscale-0 transition-all duration-1000 mt-8">
             <div className="absolute inset-0 bg-black" />
             {/* FOTO: Arena da FRC / Competição em andamento */}
             <img 
-              src="https://images.unsplash.com/photo-1563806283777-6262489c6dcb?q=80&w=2070&auto=format&fit=crop" 
+              src="/images.jpg" 
               alt="FRC Competition Arena"
               className="absolute inset-0 w-full h-full object-cover mix-blend-lighten opacity-80"
             />
