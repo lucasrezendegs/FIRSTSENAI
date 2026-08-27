@@ -69,19 +69,22 @@ export default function Sponsorship() {
           <div className="flex lg:justify-end">
             <div className="bg-zinc-950 border border-zinc-800 p-10 w-full max-w-md">
               <div className="mb-10">
-                <h3 className="text-2xl font-black text-white mb-2 uppercase tracking-tighter">Mídia Kit Oficial</h3>
-                <p className="text-zinc-400 font-light text-sm leading-relaxed">Portfólio com métricas, alcances e oportunidades exclusivas de ROI.</p>
+                <h3 className="text-2xl font-black text-white mb-2 uppercase tracking-tighter">Fale Conosco</h3>
+                <p className="text-zinc-400 font-light text-sm leading-relaxed">
+                  Tem interesse em patrocinar nossas equipes ou quer saber mais sobre o projeto? Entre em contato diretamente pelo WhatsApp.
+                </p>
               </div>
               
               <div className="flex flex-col gap-4">
-                <button className="w-full py-4 bg-white text-black font-black uppercase tracking-widest text-xs hover:bg-zinc-200 transition-colors flex items-center justify-center gap-3">
-                  <Download className="w-4 h-4" strokeWidth={3} />
-                  Baixar PDF
-                </button>
-                <button className="w-full py-4 border border-zinc-700 text-white font-black uppercase tracking-widest text-xs hover:bg-zinc-800 transition-colors flex items-center justify-center gap-3">
+                <a 
+                  href="https://wa.me/5561999789118"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full py-4 bg-white text-black font-black uppercase tracking-widest text-xs hover:bg-zinc-200 transition-colors flex items-center justify-center gap-3"
+                >
                   Falar no WhatsApp
                   <ArrowRight className="w-4 h-4" strokeWidth={3} />
-                </button>
+                </a>
               </div>
             </div>
           </div>

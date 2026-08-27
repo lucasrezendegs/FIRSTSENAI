@@ -60,10 +60,7 @@ export default function Teams() {
                 alt="Robot's District Robot"
                 className="absolute inset-0 w-full h-full object-cover grayscale mix-blend-luminosity group-hover:scale-105 transition-transform duration-1000"
               />
-              {/* Massive Number */}
-              <div className="absolute top-8 right-8 z-20 text-[6rem] md:text-[8rem] font-black text-white leading-none tracking-tighter">
-                #9484
-              </div>
+
             </div>
           </div>
 
@@ -80,10 +77,7 @@ export default function Teams() {
                 alt="Federal Force Robot"
                 className="absolute inset-0 w-full h-full object-cover grayscale mix-blend-luminosity group-hover:scale-105 transition-transform duration-1000"
               />
-              {/* Massive Number */}
-              <div className="absolute bottom-8 left-8 z-20 text-[6rem] md:text-[8rem] font-black text-white leading-none tracking-tighter">
-                #10466
-              </div>
+
             </div>
 
             <div className="flex flex-col">

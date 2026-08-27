@@ -35,13 +35,20 @@ export default function AboutFRC() {
             </div>
           </div>
 
-          <div className="relative w-full aspect-[16/9] lg:aspect-[16/4] lg:col-span-2 overflow-hidden grayscale hover:grayscale-0 transition-all duration-1000 mt-8">
-            <div className="absolute inset-0 bg-black" />
+          <div className="flex justify-center items-center opacity-80 hover:opacity-100 transition-opacity duration-500">
+            <img 
+              src="/first_robotics_logo.png" 
+              alt="FIRST Robotics Competition Logo"
+              className="w-full max-w-xs md:max-w-md lg:max-w-lg object-contain"
+            />
+          </div>
+
+          <div className="relative w-full aspect-[16/9] lg:aspect-[16/4] lg:col-span-2 overflow-hidden mt-8">
             {/* FOTO: Arena da FRC / Competição em andamento */}
             <img 
               src="/images.jpg" 
               alt="FRC Competition Arena"
-              className="absolute inset-0 w-full h-full object-cover mix-blend-lighten opacity-80"
+              className="absolute inset-0 w-full h-full object-cover"
             />
             
             <div className="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black via-black/80 to-transparent">
