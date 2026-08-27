@@ -55,12 +55,6 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <button 
-            onClick={() => handleNavClick('#sponsorship')}
-            className="px-6 py-3 bg-white text-black font-black text-[11px] tracking-widest uppercase hover:bg-zinc-200 transition-colors"
-          >
-            Patrocinar
-          </button>
         </nav>
 
         {/* Mobile Toggle */}
@@ -86,14 +80,6 @@ export default function Navbar() {
                 </button>
               </li>
             ))}
-            <li className="pt-4">
-              <button 
-                onClick={() => handleNavClick('#sponsorship')}
-                className="w-full py-4 bg-white text-black font-black text-xs tracking-widest uppercase text-center"
-              >
-                Patrocinar
-              </button>
-            </li>
           </ul>
         </div>
       )}

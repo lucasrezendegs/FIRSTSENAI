@@ -7,7 +7,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex flex-col justify-between pt-32 pb-12 overflow-hidden bg-black">
+    <section id="home" className="relative min-h-screen flex flex-col justify-between pt-28 pb-8 overflow-hidden bg-black">
       {/* Cinematic Background */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-black z-10 opacity-60" />
@@ -29,7 +29,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="flex items-center gap-4 mb-8"
+            className="flex items-center gap-4 mb-6"
           >
             <span className="w-12 h-px bg-white/30" />
             <span className="text-[10px] font-bold tracking-[0.4em] text-white uppercase">
@@ -41,7 +41,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[4rem] sm:text-[6rem] md:text-[8rem] lg:text-[10rem] font-black tracking-tighter text-white uppercase leading-[0.85]"
+            className="text-[3.5rem] sm:text-[5rem] md:text-[7rem] lg:text-[8.5rem] font-black tracking-tighter text-white uppercase leading-[0.85]"
           >
             MÁQUINAS QUE<br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-600">FORJAM LÍDERES</span>
@@ -51,7 +51,7 @@ export default function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.4 }}
-            className="mt-12 text-zinc-400 text-lg md:text-xl max-w-2xl font-light leading-relaxed"
+            className="mt-6 md:mt-8 text-zinc-400 text-base md:text-lg lg:text-xl max-w-2xl font-light leading-relaxed"
           >
             As equipes Robot's District (#9484) e Federal Force (#10466) do SENAI unem engenharia avançada e paixão para competir no maior palco de robótica do mundo.
           </motion.p>
@@ -63,7 +63,7 @@ export default function Hero() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.6 }}
-        className="relative z-20 w-full max-w-[1440px] mx-auto px-6 lg:px-12 mt-12"
+        className="relative z-20 w-full max-w-[1440px] mx-auto px-6 lg:px-12 mt-8"
       >
         <div className="grid grid-cols-2 md:grid-cols-4 border-t border-zinc-800">
           {[
